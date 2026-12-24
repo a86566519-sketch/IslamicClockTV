@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.abdullah.islamicclocktv'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.abdullah.islamicclocktv'
+        minSdk 23
+        targetSdk 30
+        versionCode 1
+        versionName '0.1.0'
+    }
+}
